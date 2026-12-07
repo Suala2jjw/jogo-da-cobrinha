@@ -1,17 +1,9 @@
 # jogo_da_cobra
 
-A new Flutter project.
+O projeto foi desenvolvido pelo estudante , sob orientação do professor Vinícius Bortolini (SUAPE 1279203) durante a disciplina de Programação Mobile no curso Técnico de Informática do IFPR União da Vitória
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Otávio Augusto Martendal
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+ o jogador controla uma criatura em movimento contínuo que deve coletar itens para pontuar e crescer, exigindo reflexos rápidos para não colidir com as paredes ou com o próprio corpo. Para modernizar a experiência, o jogo contará com modos variados (como fases com obstáculos e desafios de tempo), power-ups (bônus de velocidade, pontos ou redução de tamanho).
